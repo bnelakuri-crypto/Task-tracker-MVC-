@@ -1,0 +1,15 @@
+TaskTrackerMVC/
+│
+├── app.py
+├── models.py
+├── database.db
+│
+├── templates/
+│   ├── index.html
+│   ├── add_task.html
+│   └── edit_task.html
+│
+├── static/
+│   └── style.css
+│
+└── README.md
